@@ -10,15 +10,15 @@
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
 | Name                                                                                                 | Downloads   |
 | ---------------------------------------------------------------------------------------------------- | ----------- |
-| **Total**                                                                                            | **675,493** |
-| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 666,323     |
-| [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,639       |
+| **Total**                                                                                            | **673,826** |
+| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 664,668     |
+| [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,628       |
 | [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,341       |
 | [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 1,996       |
-| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,788       |
+| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,787       |
 | [mocha9-parallel-tests](https://www.npmjs.com/package/mocha9-parallel-tests)                         | 232         |
 | [nest-http-client](https://www.npmjs.com/package/nest-http-client)                                   | 174         |
-| **Total**                                                                                            | **675,493** |
+| **Total**                                                                                            | **673,826** |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 - **Contact Me:** Reach out via email at **naor.tedgi@gmail.com**.
