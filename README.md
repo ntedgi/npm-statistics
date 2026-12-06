@@ -10,15 +10,15 @@
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
 | Name                                                                                                 | Downloads   |
 | ---------------------------------------------------------------------------------------------------- | ----------- |
-| **Total**                                                                                            | **673,826** |
-| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 664,668     |
+| **Total**                                                                                            | **674,346** |
+| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 665,187     |
 | [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,628       |
-| [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,341       |
-| [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 1,996       |
-| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,787       |
+| [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,340       |
+| [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 1,997       |
+| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,789       |
 | [mocha9-parallel-tests](https://www.npmjs.com/package/mocha9-parallel-tests)                         | 232         |
-| [nest-http-client](https://www.npmjs.com/package/nest-http-client)                                   | 174         |
-| **Total**                                                                                            | **673,826** |
+| [nest-http-client](https://www.npmjs.com/package/nest-http-client)                                   | 173         |
+| **Total**                                                                                            | **674,346** |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 - **Contact Me:** Reach out via email at **naor.tedgi@gmail.com**.
