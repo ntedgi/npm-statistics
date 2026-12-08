@@ -10,15 +10,15 @@
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
 | Name                                                                                                 | Downloads   |
 | ---------------------------------------------------------------------------------------------------- | ----------- |
-| **Total**                                                                                            | **674,917** |
-| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 665,741     |
-| [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,629       |
-| [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,355       |
-| [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 1,999       |
-| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,788       |
+| **Total**                                                                                            | **675,326** |
+| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 666,166     |
+| [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,619       |
+| [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,349       |
+| [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 2,000       |
+| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,787       |
 | [mocha9-parallel-tests](https://www.npmjs.com/package/mocha9-parallel-tests)                         | 232         |
 | [nest-http-client](https://www.npmjs.com/package/nest-http-client)                                   | 173         |
-| **Total**                                                                                            | **674,917** |
+| **Total**                                                                                            | **675,326** |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 - **Contact Me:** Reach out via email at **naor.tedgi@gmail.com**.
