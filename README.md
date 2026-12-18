@@ -10,15 +10,15 @@
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
 | Name                                                                                                 | Downloads   |
 | ---------------------------------------------------------------------------------------------------- | ----------- |
-| **Total**                                                                                            | **681,115** |
-| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 671,526     |
-| [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,494       |
-| [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 2,438       |
-| [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,428       |
-| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,790       |
-| [mocha9-parallel-tests](https://www.npmjs.com/package/mocha9-parallel-tests)                         | 244         |
-| [nest-http-client](https://www.npmjs.com/package/nest-http-client)                                   | 195         |
-| **Total**                                                                                            | **681,115** |
+| **Total**                                                                                            | **681,365** |
+| [express-body-parser-error-handler](https://www.npmjs.com/package/express-body-parser-error-handler) | 671,710     |
+| [@ntlib/status-monitor-nestjs](https://www.npmjs.com/package/@ntlib/status-monitor-nestjs)           | 2,498       |
+| [node-efficientnet](https://www.npmjs.com/package/node-efficientnet)                                 | 2,487       |
+| [isvalid-legacy](https://www.npmjs.com/package/isvalid-legacy)                                       | 2,425       |
+| [node-valkey](https://www.npmjs.com/package/node-valkey)                                             | 1,800       |
+| [mocha9-parallel-tests](https://www.npmjs.com/package/mocha9-parallel-tests)                         | 246         |
+| [nest-http-client](https://www.npmjs.com/package/nest-http-client)                                   | 199         |
+| **Total**                                                                                            | **681,365** |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 - **Contact Me:** Reach out via email at **naor.tedgi@gmail.com**.
